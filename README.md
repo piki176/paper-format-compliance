@@ -20,7 +20,8 @@ FormaGate 是一个面向论文主稿的 Codex skill。它根据导师、学校�
 https://github.com/piki176/FormaGate/tree/main/skills/formagate
 ```
 
-安装后如果 skill 没有立即出现，请重新启动 Codex。
+Windows + Microsoft Word 是 DOCX 完整流程的推荐环境；macOS/Linux 为部分支持。
+安装后如果 skill 没有立即出现，请重新启动。
 
 ## 使用
 
