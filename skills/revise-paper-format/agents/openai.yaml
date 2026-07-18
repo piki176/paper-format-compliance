@@ -1,7 +1,0 @@
-interface:
-  display_name: "论文格式合规修改"
-  short_description: "论文、学位论文与期刊主稿格式修改，保留修订并检查表格分页"
-  default_prompt: "使用 $revise-paper-format 按提供的格式要求修改我的论文主稿，并保留修订痕迹。"
-
-policy:
-  allow_implicit_invocation: true

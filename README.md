@@ -17,7 +17,7 @@ FormaGate 是一个面向论文主稿的 Codex skill。它根据导师、学校�
 在 Codex 中使用 `$skill-installer`，安装以下 GitHub 目录：
 
 ```text
-https://github.com/piki176/FormaGate/tree/main/skills/revise-paper-format
+https://github.com/piki176/FormaGate/tree/main/skills/formagate
 ```
 
 安装后如果 skill 没有立即出现，请重新启动 Codex。
@@ -33,11 +33,11 @@ https://github.com/piki176/FormaGate/tree/main/skills/revise-paper-format
 Codex 会根据任务自动调用该 skill。需要确保调用时，也可以显式使用：
 
 ```text
-使用 $revise-paper-format 按提供的要求修改这篇论文。
+使用 $formagate 按提供的要求修改这篇论文。
 ```
 
 ## 范围
 
 该 skill 只处理论文主稿，包括正文、图表、公式、引文和参考文献。它不处理源码、数据集、补充材料、投稿表单、幻灯片或投稿系统操作。
 
-Skill 源文件位于 [`skills/revise-paper-format`](skills/revise-paper-format)。
+Skill 源文件位于 [`skills/formagate`](skills/formagate)。

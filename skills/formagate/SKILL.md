@@ -1,9 +1,9 @@
 ---
-name: revise-paper-format
+name: formagate
 description: Format, revise, restyle, or compliance-check academic manuscripts from teacher, university, conference, or journal requirements. Use whenever a user asks in Chinese or English to 修改/调整/检查论文格式, 按导师/学校/期刊/会议要求排版, 学位论文排版, 投稿格式检查, 论文格式整改, 调整摘要或引言字数, 整理参考文献格式, 保留修订痕迹, or 检查表格分页/裁切; also trigger for requests such as format my paper, thesis or dissertation formatting, journal manuscript formatting, paper template compliance, manuscript revision, or submission-format QA, even when the skill name is not mentioned. Extract requirements from DOCX, PDF, webpages, text, or images; preserve the original and visible revision history; support format-only and full-compliance text editing; highlight user-supplied identity/contact fields in yellow; and enforce strict rendered QA. Limit scope to the main manuscript, including figures, tables, equations, citations, and references; exclude source code, datasets, supplements, forms, slides, and submission portals.
 ---
 
-# Revise Paper Format
+# FormaGate
 
 Apply requirements to an existing academic manuscript, preserve a reviewable change history, and deliver only one revised manuscript version after structural and visual checks pass.
 
